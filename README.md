@@ -6,7 +6,7 @@
 
 I learn frontier AI by putting it on real computers, using it every day, and publishing what survives contact with reality.
 
-[Penglai](https://github.com/kevinchennewbee/PenglaiAgent) · [Latest release](https://github.com/kevinchennewbee/PenglaiAgent/releases/tag/v0.5.5) · [Website](https://penglai.pages.dev) · [中文](#中文)
+[Penglai (retired)](https://github.com/kevinchennewbee/PenglaiAgent) · [中文](#中文)
 
 </div>
 
@@ -18,7 +18,7 @@ My background is in networking, security, and operations. I did not begin as a s
 
 I am interested in AI agents, computer use, local deployment, Chinese speech, memory, and the unglamorous product work around them. Installation, permissions, updates, logs, failure recovery, and honest evidence matter as much as a good model response.
 
-I write about the experiments on **KevinAIStack**, my WeChat public account. Earlier projects taught me a great deal about Hermes, OpenClaw-style personal assistants, memory systems, local speech, and running agents on a Mac mini. Penglai is where those lessons became a product of my own.
+I write about the experiments on **KevinAIStack**, my WeChat public account. Earlier projects taught me a great deal about Hermes, OpenClaw-style personal assistants, memory systems, local speech, and running agents on a Mac mini. Penglai was where those lessons became a product of my own.
 
 ## What I believe
 
@@ -30,19 +30,11 @@ I write about the experiments on **KevinAIStack**, my WeChat public account. Ear
 - **Lower the entrance fee.** People should not need to become terminal experts before an agent can help them.
 - **Build one honest step at a time.** A smaller thing that works every day is worth more than a large promise.
 
-## Penglai
+## Penglai, June to December 2026
 
-[**Penglai 0.5.5**](https://github.com/kevinchennewbee/PenglaiAgent) packages the official [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) into a desktop application for Apple Silicon, Intel Mac, and Windows x64.
+[**Penglai**](https://github.com/kevinchennewbee/PenglaiAgent) was a desktop distribution of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness): installers, guided setup, memory, chat-app messaging and local voice for people who don't live in a terminal. It went through 28 public releases.
 
-DSH is the only agent core. Penglai adds the parts that make it usable as a personal computer product: first-run setup, process supervision, updates, uninstall, a signed Plugin Center, Office, Workspace-isolated Memory, Weixin and Feishu messaging, and optional local speech recognition and voice generation.
-
-Office and Memory are included and enabled for a fresh installation. Messaging, SenseVoice, MOSS-TTS, and Companion wait for the user. The source is MIT licensed, the public Release is immutable, and the trust limits are stated plainly.
-
-<p align="center">
-  <a href="https://github.com/kevinchennewbee/PenglaiAgent/releases/tag/v0.5.5"><img src="https://img.shields.io/badge/Penglai-0.5.5-0f766e?style=for-the-badge" alt="Penglai 0.5.5"></a>
-  <a href="https://github.com/kevinchennewbee/PenglaiAgent"><img src="https://img.shields.io/badge/source-MIT-16a34a?style=for-the-badge&logo=github" alt="MIT source"></a>
-  <a href="https://penglai.pages.dev"><img src="https://img.shields.io/badge/website-penglai.pages.dev-334155?style=for-the-badge" alt="Penglai website"></a>
-</p>
+DeepSeek shipped its official desktop app on September 29, 2026, six days after Penglai 0.6.6. I ended maintenance on December 23, 2026. The code stays available under the MIT license, and the repository explains how to move on and what I learned.
 
 ## Areas I work in
 
@@ -74,7 +66,7 @@ Topics have included running large agent workloads, comparing memory systems, mo
 
 我长期关注 AI Agent、Computer Use、本地部署、中文语音和记忆系统。对我来说,模型回答得聪明只是开始。安装是否顺利、权限讲不讲得清、升级会不会把用户卡住、失败以后能不能恢复,同样决定一个 Agent 能不能进入日常生活。
 
-微信公众号 **KevinAIStack** 记录了这些实践。从 Hermes、OpenClaw 一类个人助手,到记忆系统、本地语音和 Mac mini 上的长期运行,我玩过很多方案。蓬莱是这些经验第一次真正收拢成自己的产品。
+微信公众号 **KevinAIStack** 记录了这些实践。从 Hermes、OpenClaw 一类个人助手,到记忆系统、本地语音和 Mac mini 上的长期运行,我玩过很多方案。蓬莱是这些经验第一次真正收拢成自己的产品,现在它已经完成了自己的使命。
 
 ## 我相信什么
 
@@ -86,13 +78,11 @@ Topics have included running large agent workloads, comparing memory systems, mo
 - **降低使用门槛。** 普通人不应该先成为终端专家,才有资格用上 Agent。
 - **一步一步做真的。** 一个每天能用的小东西,比一个宏大的承诺更有价值。
 
-## 蓬莱
+## 蓬莱,2026 年 6 月至 12 月
 
-[**蓬莱 0.5.5**](https://github.com/kevinchennewbee/PenglaiAgent) 把官方 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 装进桌面客户端,支持 Apple 芯片 Mac、Intel Mac 和 Windows x64。
+[**蓬莱**](https://github.com/kevinchennewbee/PenglaiAgent) 是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的桌面发行版,为不熟悉终端的人提供安装包、首次引导、记忆、聊天软件接入和本地语音,一共公开发布了 28 个版本。
 
-DSH 是唯一 Agent 核心。蓬莱补上一个个人电脑产品真正需要的部分: 首次引导、进程守护、升级、卸载、签名插件中心、蓬莱办公、按 Workspace 隔离的蓬莱记忆、微信与飞书消息,以及可选的本地语音识别和语音生成。
-
-办公和记忆在全新安装中默认启用。手机消息、SenseVoice、MOSS-TTS 和主动陪伴等待用户自己开启。源码采用 MIT 许可,公开 Release 不可变,做到了什么和没有做到什么都会讲清楚。
+2026 年 9 月 29 日,也就是蓬莱 0.6.6 发布六天后,DeepSeek 推出了官方桌面版。12 月 23 日,我停止了蓬莱的维护。代码按 MIT 许可保留,仓库里写了怎样迁移,以及我从中学到了什么。
 
 ## 我在写什么
 
